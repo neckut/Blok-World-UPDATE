@@ -1,8 +1,8 @@
 {
 	"mandatory": true,
 	"notes": "Update baru tersedia.",
-	"sha256": "f6315a556386661ab99e9b03c690d9dfd6e288427264c7dc2c266e3f4eee313d",
-	"sig": "nRKr4D3QKUam0LtWbSDWTSm5zVNZlIrZISRvA3Vpx7NOd/dRkSWN/KF/1hBbXUfwanBylyX7bdBashNusD0XO7ZMz+35+qmVDlvaEMCMD7g3SakhyXROEYSW8jruS7fl+heaByaBjKfqhIJpd7PxkJc6EOyJ2neR9IUkNYAIwyYXMN7BZDf2d65Ilzc80OYtt5BCS/db84Fbv7GAW5SrMgmMnyBFxMHlgU2GvdD9UqAAEH9b4+q00GLu8EMuZa6414cLD+hP/5v7CMG39yTFWe76Z4KjI1CEkP2+AkctVMQB4SBJa0oHbHCng2O2+BbHLtD18lZHbj+FMBtqoIUqGg==",
-	"url": "https://raw.githubusercontent.com/neckut/Blok-World-UPDATE/main/patch_v25.pck",
-	"version": 25
+	"sha256": "8a48bccd70d021690cf34fac95d6a8fe799a0ec992bfa8e813bbcbc7bad17d2e",
+	"sig": "iCSyXYKTtMolvvn6BNtYk3w2J+fx4pkb1BavNbQnrWLAyGwU5caXUM3AP0DbFQ+TQp/yavDAa8gYxhKUcN5fs4EUcLHYxTKc9qLdGqIfFx683CVR67zb7yKKWyvQlPFkd70i3720/6VI12TsAb8/LZqjuo6JKIf1+6wWFMnSOYjjwFB2zVCWcxhbfHXEX72BDSxk+TLR3DimVOLu0QAyXeP6+LSyS05GkWi6CFXNVzBDG0U9Uw5vUugIh1CEq+EktZSxU1BL00EggujJUxEj25FzAvGZKBuH6QxbhiSQzbPG2QWewRLChD7Pc5MVP2RnnLHiAoh0fuB41ZrIGfR2Gw==",
+	"url": "https://raw.githubusercontent.com/neckut/Blok-World-UPDATE/main/patch_v26.pck",
+	"version": 26
 }
